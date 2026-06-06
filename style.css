@@ -1,0 +1,15 @@
+body{
+    background-color:#f4f4f4;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.list-group-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
